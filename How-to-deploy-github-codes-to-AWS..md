@@ -1,4 +1,4 @@
-# How to deploy github codes to AWS.
+
 
 1) Login to 34.231.208.243 using "ubuntu" username and your SSH key.
 2) Change to root "sudo -s"
