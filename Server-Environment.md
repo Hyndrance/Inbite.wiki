@@ -1,0 +1,4 @@
+-Ubuntu 16.04
+-Apache
+-Mysql
+-Php 7.0
