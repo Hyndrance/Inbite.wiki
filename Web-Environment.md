@@ -11,3 +11,7 @@ mkdir stagging
 sudo chown -R www-data:www-data stagging
 sudo -Hu www-data git clone https://github.com/Hyndrance/Inbite.git /var/www/stagging
 cp -a /var/www/stagging/. /var/www/html
+
+
+Reference: https://gist.github.com/oodavid/1809044#setup-git
+Note to replace the "apache" user with "www-data"
